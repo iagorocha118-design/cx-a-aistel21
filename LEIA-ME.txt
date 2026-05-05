@@ -1,0 +1,13 @@
+AÇAISTEL APP INTEGRADO
+
+Arquivos:
+- index.html -> tela inicial
+- raspadinha.html -> mantém o Firebase e dados atuais da raspadinha
+- painel-raspadinha.html -> mantém o painel atual da raspadinha
+- pedidos.html -> pedidos online com Firebase
+- caixa.html -> caixa diário integrado com importação de pedidos pagos
+
+IMPORTANTE
+1) Se você publicar NO MESMO PROJETO/DOMÍNIO do caixa anterior, os fechamentos locais tendem a continuar, porque mantive a mesma chave do localStorage.
+2) Os dados da raspadinha e do painel da raspadinha permanecem porque continuam usando o mesmo Firebase.
+3) Para o painel de pedidos funcionar, a coleção 'pedidos' precisa estar liberada nas regras.

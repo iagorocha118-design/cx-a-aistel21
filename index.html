@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Açaistel App Integrado</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#4b007d">
+  <style>
+    :root{--bg:#2b0148;--bg2:#4b007d;--card:#5f0099;--gold:#ffd54a;--text:#fff;--muted:#ead9ff;--line:rgba(255,255,255,.14)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,var(--bg),#210038)}
+    .wrap{max-width:560px;margin:0 auto;min-height:100vh;padding:22px 16px 32px;display:flex;flex-direction:column}
+    .hero{padding:12px 8px 8px;text-align:center}
+    .hero h1{margin:0;font-size:44px;font-weight:800}
+    .hero h1 span{color:var(--gold)}
+    .hero p{margin:10px 0 0;color:var(--muted);line-height:1.45;font-size:16px}
+    .stack{margin-top:18px;display:grid;gap:14px}
+    .card{display:block;text-decoration:none;color:inherit;background:linear-gradient(180deg,var(--card),#6d12ad);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 16px 40px rgba(0,0,0,.24)}
+    .icon{font-size:34px;margin-bottom:10px}
+    .title{font-size:24px;font-weight:800;margin-bottom:6px}
+    .desc{color:var(--muted);font-size:15px;line-height:1.4}
+    .badge{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:999px;background:rgba(255,213,74,.14);border:1px solid rgba(255,213,74,.25);color:var(--gold);font-weight:700;font-size:13px}
+    .footer{margin-top:auto;padding-top:18px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1><span>Aça</span>istel</h1>
+      <p>App integrado com raspadinha, pedidos, estoque, caixa diário e painel administrativo.</p>
+    </div>
+
+    <div class="stack">
+      <a class="card" href="raspadinha.html">
+        <div class="icon">🎁</div>
+        <div class="title">Raspadinha</div>
+        <div class="desc">Promoção principal com Firebase e resgate por WhatsApp.</div>
+        <div class="badge">Cliente final</div>
+      </a>
+
+      <a class="card" href="painel-raspadinha.html">
+        <div class="icon">📋</div>
+        <div class="title">Painel da raspadinha</div>
+        <div class="desc">Visualize jogadas, códigos, prêmios e marque resgates.</div>
+        <div class="badge">Admin</div>
+      </a>
+
+      <a class="card" href="pedidos.html">
+        <div class="icon">🛵</div>
+        <div class="title">Painel de pedidos</div>
+        <div class="desc">Pedidos por dia, entrega separada, códigos rápidos e relatórios mensais.</div>
+        <div class="badge">Operação</div>
+      </a>
+
+      <a class="card" href="caixa.html">
+        <div class="icon">💰</div>
+        <div class="title">Caixa diário</div>
+        <div class="desc">Fechamento completo com separação de estoque, operacional, pessoal e sincronização segura dos pedidos pagos.</div>
+        <div class="badge">Financeiro</div>
+      </a>
+
+      <a class="card" href="estoque.html">
+        <div class="icon">📦</div>
+        <div class="title">Estoque</div>
+        <div class="desc">Controle detalhado e integrado com o painel de pedidos.</div>
+        <div class="badge">Suprimentos</div>
+      </a>
+
+      
+      <a class="card" href="relatorios.html">
+        <div class="icon">📊</div>
+        <div class="title">Relatórios</div>
+        <div class="desc">Ranking de clientes, produtos vendidos, histórico por cliente e PDF mensal.</div>
+        <div class="badge">Gestão</div>
+      </a>
+
+      <a class="card" href="admin.html">
+        <div class="icon">⚙️</div>
+        <div class="title">Painel administrativo</div>
+        <div class="desc">Meta diária, catálogo de códigos, preço padrão e ajustes sem mexer no código.</div>
+        <div class="badge">Gestão</div>
+      </a>
+    </div>
+
+    <div class="footer">Açaistel • versão integrada avançada</div>
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
